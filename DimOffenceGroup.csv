@@ -1,0 +1,24 @@
+OffenceKey,OffenceGroup,OffenceSubgroup,OffenceCategory
+1,Criminal damage and arson,Arson,Other
+2,Criminal damage and arson,Criminal damage,Other
+3,Drug offences,Possession of drugs,Other
+4,Drug offences,Trafficking of drugs,Other
+5,Miscellaneous crimes against society,Miscellaneous crimes against society,Other
+6,Possession of weapons offences,Possession of weapons offences,Other
+7,Public order offences,Public order offences,Other
+8,Robbery,Robbery of business property,Acquisitive
+9,Robbery,Robbery of personal property,Acquisitive
+10,Sexual offences,Other sexual offences,Violent
+11,Sexual offences,Rape offences,Violent
+12,Theft offences,Bicycle theft,Acquisitive
+13,Theft offences,Non-residential burglary,Acquisitive
+14,Theft offences,Other theft offences,Acquisitive
+15,Theft offences,Residential burglary,Acquisitive
+16,Theft offences,Shoplifting,Acquisitive
+17,Theft offences,Theft from the person,Acquisitive
+18,Theft offences,Vehicle offences,Acquisitive
+19,Violence against the person,Death or serious injury - unlawful driving,Violent
+20,Violence against the person,Homicide,Violent
+21,Violence against the person,Stalking and harassment,Violent
+22,Violence against the person,Violence with injury,Violent
+23,Violence against the person,Violence without injury,Violent
